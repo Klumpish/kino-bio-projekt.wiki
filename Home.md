@@ -1,11 +1,11 @@
 Welcome to the kino-bio-projekt wiki!
 
-Mötesanteckningar
+### Mötesanteckningar
 
-6/02/25 
+## 6/02/25 
 Vi kollar igenom den sista PR och ska merga allt och sedan debugga.
 
-5/02/25
+## 5/02/25
 Vi går igenom hur API dokumentationen ska se ut, vilket Alfred postar ett förslag i vårt discord.
 alla tycker att det ser bra ut.
 
@@ -16,10 +16,10 @@ göra klart dokumentationen. Följ Alfreds tips i Discord.
 gör en npm build
 lägg till await på rad 9 i filen API.js gjort på min PR med documentation //Henrik
 
-4/02/25
+## 4/02/25
 
 
-3/02/25
+## 3/02/25
 Vi går igenom PR. Alla får presentera och demonstrera vad de gjort. De som känner sig redo att merga sina PR till main gör det.
 
 Vad som ska göras härnäst: 
@@ -32,10 +32,10 @@ Sortera alla filer/mappar för snyggare filstruktur.
 Vi återkommer gällande VG-uppgifter. 
 
 
-31/01/25
+## 31/01/25
 Vi sammanfattar kort vad vi gjort och bestämmer att vi kommer att höras via Discord under helgen.  
 
-30/01/25
+## 30/01/25
 
 Vi börjar med att prata om hur våra uppgifter har gått.
 
@@ -44,7 +44,7 @@ Henrik -fortsätt arbeta med att bygga logic för visningstider på enskild movi
 Alfred - Jag kommer se över att få paginering att fungera på reviews rutan i detaljsidan för enskilda filmer. Samt se över hur jag ska kunna testa detta. Jag kommer även försöka koppla det till Kirills cmsAdapter.
 Patrik - ligger efter pga sjukdom. Jobbar ikapp i helgen med att hämta recensioner och filtrera ut senaste 30 dagarna och beräkna snittbetyg per film. 
 
-29/01/25
+## 29/01/25
 Vi diskuterar uppgiften och hur vi ska bemöta den. Kommer fram till att vi tolkat det som att vi ska skapa en slags ‘växel’/adapter (som typ Bruno) för att fetcha plankton-API:erna. Vi misstänker att ‘växeln’/adaptern ska ligga i en egen fil (lite likt server.js).
 Vi bestämmer att börja programmera front-end och lägga upp strukturen för våra sidor. Vi avvaktar lite med back-end-delen.
 
@@ -63,7 +63,7 @@ klient fetch() -> backend fetch -> cms
 
 Link till [github-Project](https://github.com/users/Klumpish/projects/5)
 
-28/01/25
+## 28/01/25
 
 Vi tog Henriks repo, och vi behövde installera Node-fetch, Nodemon och Cross-env för att få det att fungera. För att starta projektet behöver man kör npm start då startas både nodemon server.js och vite
 
