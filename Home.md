@@ -52,7 +52,7 @@ Vi bestämmer att börja programmera front-end och lägga upp strukturen för v�
 
 Inför morgondagen ska vi ha kollat upp några videor om hur API fungerar och hur man designar det.
 
-
+![Skärmbild 2025-02-02 202553](https://github.com/user-attachments/assets/c078626b-3874-4174-8579-7295f8690c13)
 Patrik kom med detta som ett förslag för hur vi ska lägga upp vår api.
 
 
