@@ -1,6 +1,6 @@
-Welcome to the kino-bio-projekt wiki!
+_Welcome to the kino-bio-projekt wiki!_
 
-### Mötesanteckningar
+# Mötesanteckningar
 
 ## 6/02/25 
 Vi kollar igenom den sista PR och ska merga allt och sedan debugga.
