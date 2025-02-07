@@ -1,6 +1,8 @@
 _Welcome to the kino-bio-projekt wiki!_
 
 # Mötesanteckningar
+## 7/02/25 
+Vi mergar det sista och Henrik gör sedan en build på allt.
 
 ## 6/02/25 
 Vi kollar igenom den sista PR och ska merga allt och sedan debugga.
